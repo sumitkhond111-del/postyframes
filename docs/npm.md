@@ -44,13 +44,11 @@ Linux: the program of v0.9.33 needs glibc 2.35 or later, `libgcc_s` and `libfont
 
 ## Assumptions
 
-- npm accepts the name `postyframes`. It answers 404 today, which proves only that nobody uses it.
-- The scope `postyframes` is free. The registry cannot be asked for that; the page for a new organisation says it.
 - `npm stage publish` takes a path to a `.tgz` as `npm publish` does. Its help shows `<package-spec>`; it was not tried.
 
 ## First publish, by the owner
 
-`npm trust` needs packages that exist, so the first version goes up by hand. It has no provenance; later ones do.
+The first version, 0.9.34, went up by hand on 26 December 2026. `npm trust` needs packages that exist, so that was the only way. It has no provenance; later ones do.
 
 1. On npmjs.com: an account with two-factor authentication, and a free organisation with the name `postyframes`.
 2. In a clone of the public repository, on the tag of the release (the tag must hold the folder `npm/`):
