@@ -1,6 +1,6 @@
 # PostyFrames on npm
 
-State on 25 December 2026: prepared, nothing published. The switch for publishing is off.
+State on 26 December 2026: version 0.9.34 is published, all five packages. It was put there by hand; publishing from GitHub is still switched off.
 
 ## How it is built
 
